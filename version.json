@@ -1,13 +1,13 @@
 {
-  "version": "3.13.1",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.13.1.ccx",
+  "version": "3.19.3",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.19.3.ccx",
   "notes": {
-    "en": "New: Shadow Maker tool (realistic cast shadow for any cut-out product). Several behind-the-scenes fixes and improvements.",
-    "bn": "নতুন: Shadow Maker টুল (কাট-আউট প্রোডাক্টে বাস্তবসম্মত শ্যাডো যুক্ত করে)। পেছনে আরও কিছু ঠিকঠাক ও উন্নতি।"
+    "en": "New: buy Aura Studio right inside the plugin with bKash (99 Tk) and get your key instantly, plus Find my license. New Smart Rim Light tool. Many fixes and improvements.",
+    "bn": "নতুন: প্লাগইনের ভেতর থেকেই bKash দিয়ে Aura Studio কিনুন (৯৯ টাকা), সাথে সাথে কী পাবেন। হারানো কী ফিরে পেতে Find my license। নতুন Smart Rim Light টুল। আরও অনেক ঠিকঠাক ও উন্নতি।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.13.1.json",
-    "sha256": "beefe6ea43fbb28ecea03567e6fa6526440f006262fa05a73d53168e3494d9c3",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.19.3.json",
+    "sha256": "0da4282ec53ff2ceb4e9d1217fdf34bb0d364128f196335ecc7d799157b14eea",
     "shell": 2
   }
 }
