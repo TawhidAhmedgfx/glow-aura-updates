@@ -1,13 +1,13 @@
 {
-  "version": "3.20.1",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.20.1.ccx",
+  "version": "3.22.4",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.22.4.ccx",
   "notes": {
-    "en": "Aura Studio is now buy-only: a 299 Tk lifetime license (launch offer, was 500) you pay with bKash right inside the plugin and get your key instantly. Stronger login (email + WhatsApp or password must match). Many fixes.",
-    "bn": "Aura Studio এখন সরাসরি কিনতে হয়: ২৯৯ টাকায় লাইফটাইম লাইসেন্স (লঞ্চ অফার, আগে ৫০০), প্লাগইনের ভেতরেই bKash দিয়ে পেমেন্ট করে সাথে সাথে কী পাবেন। লগইন আরও কড়া (ইমেইল + WhatsApp বা পাসওয়ার্ড মিলতে হবে)। অনেক ঠিকঠাক।"
+    "en": "Two new tools! Slim PSD shrinks any heavy PSD under 300/350/400 MB in one click while keeping every layer. Unpack Smart Object turns a Smart Object back into editable layers and auto-groups them. Smooth Stroke is much better too: works with the Brush and long lines, crisp edges, and a new Hardness control. Plus fixes.",
+    "bn": "দুটি নতুন টুল! Slim PSD এক ক্লিকে যেকোনো ভারী PSD ৩০০/৩৫০/৪০০ MB-র নিচে নামায়, সব লেয়ার রেখে। Unpack Smart Object একটা Smart Object-কে আবার এডিটযোগ্য লেয়ারে খুলে অটো গ্রুপ করে। Smooth Stroke-ও অনেক ভালো হয়েছে: Brush আর লম্বা লাইনে কাজ করে, কিনারা শার্প, নতুন Hardness কন্ট্রোল। সাথে অনেক ঠিকঠাক।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.20.1.json",
-    "sha256": "4d19d0b9a6de0cb9b5780558fe48e30b99ec1e0bd83ff826736462dff8af9237",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.22.4.json",
+    "sha256": "9ec956c7b4449410adb0574cc15a689849e5fce5293ee0a670b14355d87cc53c",
     "shell": 2
   }
 }
