@@ -1,13 +1,13 @@
 {
-  "version": "3.22.4",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.22.4.ccx",
+  "version": "3.25.0",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.25.0.ccx",
   "notes": {
-    "en": "Two new tools! Slim PSD shrinks any heavy PSD under 300/350/400 MB in one click while keeping every layer. Unpack Smart Object turns a Smart Object back into editable layers and auto-groups them. Smooth Stroke is much better too: works with the Brush and long lines, crisp edges, and a new Hardness control. Plus fixes.",
-    "bn": "দুটি নতুন টুল! Slim PSD এক ক্লিকে যেকোনো ভারী PSD ৩০০/৩৫০/৪০০ MB-র নিচে নামায়, সব লেয়ার রেখে। Unpack Smart Object একটা Smart Object-কে আবার এডিটযোগ্য লেয়ারে খুলে অটো গ্রুপ করে। Smooth Stroke-ও অনেক ভালো হয়েছে: Brush আর লম্বা লাইনে কাজ করে, কিনারা শার্প, নতুন Hardness কন্ট্রোল। সাথে অনেক ঠিকঠাক।"
+    "en": "Two new tools! Aura Gradient: pick a colour and get endless fresh designer gradients, apply in one tap, save them and export or import real Photoshop .grd files. Fluted Glass: the trendy reeded / ribbed glass look on any shape, Pen path or selection in one click, with live edits, one-click colour, Liquid / Frosted / Clear and every Photoshop blend mode. Also: smoother sliders in every tool, faster rendering, and a new Free up RAM button in Settings.",
+    "bn": "দুটি নতুন টুল! Aura Gradient: একটা রঙ বাছুন, অসংখ্য নতুন ডিজাইনার গ্রেডিয়েন্ট পাবেন, এক ট্যাপে বসান, সেভ করুন, আসল Photoshop .grd ফাইল এক্সপোর্ট/ইমপোর্ট করুন। Fluted Glass: যেকোনো শেপ, Pen path বা সিলেকশনে এক ক্লিকে ট্রেন্ডি খাঁজকাটা কাচের লুক, লাইভ এডিট, এক ক্লিকে রঙ, Liquid / Frosted / Clear আর Photoshop-এর সব ব্লেন্ড মোড। সাথে: সব টুলে আরো স্মুথ স্লাইডার, দ্রুত রেন্ডার, আর Settings-এ নতুন Free up RAM বাটন।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.22.4.json",
-    "sha256": "9ec956c7b4449410adb0574cc15a689849e5fce5293ee0a670b14355d87cc53c",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.25.0.json",
+    "sha256": "3e4b9ef11fac77e26ecc1df664f2cbb91d9789ae94cceff729cb848a36bb08f3",
     "shell": 2
   }
 }
