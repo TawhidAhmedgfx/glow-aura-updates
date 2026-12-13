@@ -1,13 +1,13 @@
 {
-  "version": "3.25.0",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.25.0.ccx",
+  "version": "3.28.0",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.28.0.ccx",
   "notes": {
-    "en": "Two new tools! Aura Gradient: pick a colour and get endless fresh designer gradients, apply in one tap, save them and export or import real Photoshop .grd files. Fluted Glass: the trendy reeded / ribbed glass look on any shape, Pen path or selection in one click, with live edits, one-click colour, Liquid / Frosted / Clear and every Photoshop blend mode. Also: smoother sliders in every tool, faster rendering, and a new Free up RAM button in Settings.",
-    "bn": "দুটি নতুন টুল! Aura Gradient: একটা রঙ বাছুন, অসংখ্য নতুন ডিজাইনার গ্রেডিয়েন্ট পাবেন, এক ট্যাপে বসান, সেভ করুন, আসল Photoshop .grd ফাইল এক্সপোর্ট/ইমপোর্ট করুন। Fluted Glass: যেকোনো শেপ, Pen path বা সিলেকশনে এক ক্লিকে ট্রেন্ডি খাঁজকাটা কাচের লুক, লাইভ এডিট, এক ক্লিকে রঙ, Liquid / Frosted / Clear আর Photoshop-এর সব ব্লেন্ড মোড। সাথে: সব টুলে আরো স্মুথ স্লাইডার, দ্রুত রেন্ডার, আর Settings-এ নতুন Free up RAM বাটন।"
+    "en": "Big Glass update! 12 new presets with a preview dropdown, incl. Apple Liquid Glass. New Edge Light: drag the rim light where you want it. New Texture (pebbled frost). Smooth corners on every shape, and live updates now work on Photoshop 2023 (24.4). Fluted Glass redesigned: 13 trendy presets, simple sliders, auto-fit when moved. Plus collapsible sliders in every tool and faster rendering.",
+    "bn": "বড় Glass আপডেট! প্রিভিউ সহ ড্রপডাউনে ১২টি নতুন প্রিসেট, Apple Liquid Glass সহ। নতুন Edge Light: কিনারার আলো টেনে যেখানে খুশি বসান। নতুন Texture (পেবল ফ্রস্ট)। সব শেপে মসৃণ কোণা, আর Photoshop 2023 (24.4)-এও লাইভ আপডেট চলে। নতুন Fluted Glass: ১৩টি ট্রেন্ডি প্রিসেট, সহজ স্লাইডার, সরালে নিজে ফিট। সাথে সব টুলে ভাঁজ করা যায় এমন স্লাইডার আর দ্রুত রেন্ডার।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.25.0.json",
-    "sha256": "3e4b9ef11fac77e26ecc1df664f2cbb91d9789ae94cceff729cb848a36bb08f3",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.28.0.json",
+    "sha256": "8c53f47ff15f2f85f21afea9c5a652a2349c01f5cc9fc5c57811a13665fad356",
     "shell": 2
   }
 }
