@@ -1,13 +1,13 @@
 {
-  "version": "3.28.0",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.28.0.ccx",
+  "version": "3.28.1",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.28.1.ccx",
   "notes": {
-    "en": "Big Glass update! 12 new presets with a preview dropdown, incl. Apple Liquid Glass. New Edge Light: drag the rim light where you want it. New Texture (pebbled frost). Smooth corners on every shape, and live updates now work on Photoshop 2023 (24.4). Fluted Glass redesigned: 13 trendy presets, simple sliders, auto-fit when moved. Plus collapsible sliders in every tool and faster rendering.",
-    "bn": "বড় Glass আপডেট! প্রিভিউ সহ ড্রপডাউনে ১২টি নতুন প্রিসেট, Apple Liquid Glass সহ। নতুন Edge Light: কিনারার আলো টেনে যেখানে খুশি বসান। নতুন Texture (পেবল ফ্রস্ট)। সব শেপে মসৃণ কোণা, আর Photoshop 2023 (24.4)-এও লাইভ আপডেট চলে। নতুন Fluted Glass: ১৩টি ট্রেন্ডি প্রিসেট, সহজ স্লাইডার, সরালে নিজে ফিট। সাথে সব টুলে ভাঁজ করা যায় এমন স্লাইডার আর দ্রুত রেন্ডার।"
+    "en": "Glow fix: a glow is never lost now. If you leave the Glow editor without pressing Save (back button, another tool, another document, undo then redo, or closing the panel), your glow is saved automatically. Only the Cancel button throws a glow away.",
+    "bn": "গ্লো ফিক্স: এখন আর কোনো গ্লো হারাবে না। Save না চেপে Glow এডিটর থেকে বের হলে (ব্যাক বাটন, অন্য টুল, অন্য ডকুমেন্ট, undo করে আবার redo, বা প্যানেল বন্ধ করলে) আপনার গ্লো নিজে থেকেই সেভ হয়ে যায়। শুধু Cancel চাপলেই গ্লো মুছে যায়।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.28.0.json",
-    "sha256": "8c53f47ff15f2f85f21afea9c5a652a2349c01f5cc9fc5c57811a13665fad356",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.28.1.json",
+    "sha256": "ffbcbc4df986f2be06dfd5ae63e8a6b37fed7288d75e0511a5e06bf72468c46f",
     "shell": 2
   }
 }
