@@ -1,13 +1,14 @@
 {
-  "version": "3.29.0",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.29.0.ccx",
+  "version": "3.29.2",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.29.2.ccx",
   "notes": {
-    "en": "Slim PSD shows your file size and shrinks it to any MB you type. Buy with bKash or Nagad and get a receipt. Settings: reset license to log out other PCs. Social Sizes background colour is back. New round fold buttons, clearer sliders on dark themes, cleaner Home and a new update box.",
-    "bn": "Slim PSD এখন ফাইলের সাইজ দেখায় আর যত MB লিখবেন তত ছোট করে। বিকাশ বা নগদে কিনুন, রিসিট পাবেন। Settings-এ লাইসেন্স রিসেট দিয়ে অন্য পিসি লগ আউট করুন। Social Sizes-এ ব্যাকগ্রাউন্ড রং ফিরে এসেছে। নতুন গোল ভাঁজ বাটন, কালো থিমে পরিষ্কার স্লাইডার, পরিষ্কার হোম আর নতুন আপডেট বক্স।"
+    "en": "New animated update screen with live download progress. New premium offer card with real bKash and Nagad logos. Social Sizes background color now shows in every mode. The slider fold arrow is centred and clearly visible on dark themes.",
+    "bn": "নতুন অ্যানিমেটেড আপডেট স্ক্রিন, ডাউনলোডের লাইভ % সহ। নতুন অফার কার্ড আর আসল বিকাশ ও নগদ লোগো। Social Sizes-এ ব্যাকগ্রাউন্ড রং এখন সব মোডে দেখা যায়। স্লাইডার ভাঁজের তীর এখন মাঝখানে আর কালো থিমে পরিষ্কার দেখা যায়।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.29.0.json",
-    "sha256": "dc59933decc1ce49992264f1b4932d59d39d5305e3c78e7d6d137b5b2ff8e695",
-    "shell": 2
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.29.2.json",
+    "sha256": "6511bfdd82004a0399b23767ad3a94b9bbb4b6fe943437a8c8e92a26afa6975e",
+    "shell": 2,
+    "bytes": 4006340
   }
 }
