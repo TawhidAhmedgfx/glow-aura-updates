@@ -1,13 +1,13 @@
 {
-  "version": "3.28.1",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.28.1.ccx",
+  "version": "3.29.0",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.29.0.ccx",
   "notes": {
-    "en": "Glow fix: a glow is never lost now. If you leave the Glow editor without pressing Save (back button, another tool, another document, undo then redo, or closing the panel), your glow is saved automatically. Only the Cancel button throws a glow away.",
-    "bn": "গ্লো ফিক্স: এখন আর কোনো গ্লো হারাবে না। Save না চেপে Glow এডিটর থেকে বের হলে (ব্যাক বাটন, অন্য টুল, অন্য ডকুমেন্ট, undo করে আবার redo, বা প্যানেল বন্ধ করলে) আপনার গ্লো নিজে থেকেই সেভ হয়ে যায়। শুধু Cancel চাপলেই গ্লো মুছে যায়।"
+    "en": "Slim PSD shows your file size and shrinks it to any MB you type. Buy with bKash or Nagad and get a receipt. Settings: reset license to log out other PCs. Social Sizes background colour is back. New round fold buttons, clearer sliders on dark themes, cleaner Home and a new update box.",
+    "bn": "Slim PSD এখন ফাইলের সাইজ দেখায় আর যত MB লিখবেন তত ছোট করে। বিকাশ বা নগদে কিনুন, রিসিট পাবেন। Settings-এ লাইসেন্স রিসেট দিয়ে অন্য পিসি লগ আউট করুন। Social Sizes-এ ব্যাকগ্রাউন্ড রং ফিরে এসেছে। নতুন গোল ভাঁজ বাটন, কালো থিমে পরিষ্কার স্লাইডার, পরিষ্কার হোম আর নতুন আপডেট বক্স।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.28.1.json",
-    "sha256": "ffbcbc4df986f2be06dfd5ae63e8a6b37fed7288d75e0511a5e06bf72468c46f",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.29.0.json",
+    "sha256": "dc59933decc1ce49992264f1b4932d59d39d5305e3c78e7d6d137b5b2ff8e695",
     "shell": 2
   }
 }
