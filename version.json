@@ -1,14 +1,14 @@
 {
-  "version": "3.29.4",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.29.4.ccx",
+  "version": "3.29.5",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.29.5.ccx",
   "notes": {
-    "en": "A much smoother Aura Studio. Buttons answer every click right away. Pages glide when you scroll. No more freezing on big files with many layers. Glass keeps the panel free while it draws. You can turn Smooth scrolling on or off in Settings.",
-    "bn": "Aura Studio এখন অনেক বেশি স্মুথ। প্রতিটা ক্লিক সাথে সাথে কাজ করে। স্ক্রল করলে পেজ মসৃণভাবে নামে। অনেক লেয়ারের বড় ফাইলেও আর হ্যাং করে না। Glass আঁকার সময়ও প্যানেল আটকে থাকে না। Settings থেকে মসৃণ স্ক্রল অন বা অফ করা যায়।"
+    "en": "Important fix: Glass could close Photoshop, mostly on Mac. Glass is much safer now on Mac and Windows. CMYK files get a clear message instead of a crash. All tools handle picture data more safely. If Photoshop ever closes while a tool is working, Settings has a short report you can send.",
+    "bn": "জরুরি ফিক্স: Glass ব্যবহার করলে কারও কারও ফটোশপ বন্ধ হয়ে যেত, বিশেষ করে Mac-এ। এখন Mac আর Windows দুটোতেই Glass অনেক নিরাপদ। CMYK ফাইলে ক্র্যাশের বদলে পরিষ্কার মেসেজ আসে। সব টুল ছবির ডেটা আরও নিরাপদে ব্যবহার করে। কখনো ফটোশপ বন্ধ হলে Settings থেকে ছোট রিপোর্ট পাঠানো যায়।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.29.4.json",
-    "sha256": "51f76f210a34448b39d9e341cc3d2544aa8872fbf5896afb61482085c9d59109",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.29.5.json",
+    "sha256": "f304520741ae508c4e072c55ca3751f62633f97ad899bb8418fa2d41e300155f",
     "shell": 2,
-    "bytes": 3640219
+    "bytes": 3616021
   }
 }
