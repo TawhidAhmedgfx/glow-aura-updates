@@ -1,14 +1,14 @@
 {
-  "version": "3.29.2",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.29.2.ccx",
+  "version": "3.29.4",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.29.4.ccx",
   "notes": {
-    "en": "New animated update screen with live download progress. New premium offer card with real bKash and Nagad logos. Social Sizes background color now shows in every mode. The slider fold arrow is centred and clearly visible on dark themes.",
-    "bn": "নতুন অ্যানিমেটেড আপডেট স্ক্রিন, ডাউনলোডের লাইভ % সহ। নতুন অফার কার্ড আর আসল বিকাশ ও নগদ লোগো। Social Sizes-এ ব্যাকগ্রাউন্ড রং এখন সব মোডে দেখা যায়। স্লাইডার ভাঁজের তীর এখন মাঝখানে আর কালো থিমে পরিষ্কার দেখা যায়।"
+    "en": "A much smoother Aura Studio. Buttons answer every click right away. Pages glide when you scroll. No more freezing on big files with many layers. Glass keeps the panel free while it draws. You can turn Smooth scrolling on or off in Settings.",
+    "bn": "Aura Studio এখন অনেক বেশি স্মুথ। প্রতিটা ক্লিক সাথে সাথে কাজ করে। স্ক্রল করলে পেজ মসৃণভাবে নামে। অনেক লেয়ারের বড় ফাইলেও আর হ্যাং করে না। Glass আঁকার সময়ও প্যানেল আটকে থাকে না। Settings থেকে মসৃণ স্ক্রল অন বা অফ করা যায়।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.29.2.json",
-    "sha256": "6511bfdd82004a0399b23767ad3a94b9bbb4b6fe943437a8c8e92a26afa6975e",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.29.4.json",
+    "sha256": "51f76f210a34448b39d9e341cc3d2544aa8872fbf5896afb61482085c9d59109",
     "shell": 2,
-    "bytes": 4006340
+    "bytes": 3640219
   }
 }
