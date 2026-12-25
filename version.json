@@ -1,14 +1,14 @@
 {
-  "version": "3.30.0",
-  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.30.0.ccx",
+  "version": "3.30.1",
+  "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/releases/GlowAura-3.30.1.ccx",
   "notes": {
-    "en": "New: Mac mode. The login page now lets you choose Windows or Mac (also in Settings, and it is picked for you). On a Mac the tools work in a gentler way, and Extra safe mode adds short rests while Glass is made. On a Mac with Photoshop 28.0? Please also update Photoshop. All tools are still included.",
-    "bn": "নতুন: Mac মোড। এখন লগইন পেজে Windows বা Mac বেছে নেওয়া যায় (Settings-এও আছে, আর নিজে থেকেই ঠিকটা বেছে নেয়)। Mac-এ টুলগুলো আরও হালকা নিয়মে কাজ করে, আর Extra safe মোডে Glass বানানোর সময় ছোট বিরতি থাকে। Mac-এ Photoshop 28.0 থাকলে ফটোশপও আপডেট করে নিন। সব টুল আগের মতোই আছে।"
+    "en": "Important for Mac: opening the Glass tool could close Photoshop. The Glass page now opens without any heavy work, and on a Mac Glass is made with the older, proven code. The Glass page also opens faster on Windows. If Photoshop ever closes again, Settings has a short report you can send.",
+    "bn": "Mac-এর জন্য জরুরি: Glass টুল খুললেই কারও কারও ফটোশপ বন্ধ হয়ে যেত। এখন Glass পেজ কোনো ভারী কাজ ছাড়াই খোলে, আর Mac-এ Glass আগের পরীক্ষিত কোডে তৈরি হয়। Windows-এও Glass পেজ আরও দ্রুত খোলে। আবার কখনো ফটোশপ বন্ধ হলে Settings থেকে ছোট রিপোর্ট পাঠানো যায়।"
   },
   "live": {
-    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.30.0.json",
-    "sha256": "fabd0d1c4012421cea8b9379ef953fd4a05ceb495e74c96f63c48b16337c0da6",
+    "url": "https://raw.githubusercontent.com/TawhidAhmedgfx/glow-aura-updates/main/live/bundle-3.30.1.json",
+    "sha256": "a8201342e4612e5ae11ddf2447be68e82c4c8feb578c3f579be06c4713586022",
     "shell": 2,
-    "bytes": 3833031
+    "bytes": 3903603
   }
 }
